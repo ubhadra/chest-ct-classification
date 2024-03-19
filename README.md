@@ -11,14 +11,27 @@
 8. Update the dvc.yaml
 
 
+## New Mlflow Dagshub Connection URI
+MLFLOW_TRACKING_URI=https://dagshub.com/<DAGSHUB_USER>/Chest-Disease-Classification-from-Chest-CT-Scan-Image.mlflow \
+MLFLOW_TRACKING_USERNAME=<DAGSHUB_USERNAME> \
+MLFLOW_TRACKING_PASSWORD=<DAGSHUB_TOKEN> \
+python script.py
 
-## Mlflow Dagshub Cinnection URI
+
+# New Run from Bash Terminal
+export MLFLOW_TRACKING_URI=https://dagshub.com/<DAGSHUB_USER>/Chest-Disease-Classification-from-Chest-CT-Scan-Image.mlflow
+export MLFLOW_TRACKING_USERNAME=<DAGSHUB_USERNAME>
+export MLFLOW_TRACKING_PASSWORD=<DAGSHUB_TOKEN>
+
+
+
+## Old Mlflow Dagshub Connection URI
 MLFLOW_TRACKING_URI=https://dagshub.com/<DAGSHUB_USER>/MLflow_Demo.mlflow \
 MLFLOW_TRACKING_USERNAME=<DAGSHUB_USERNAME> \
 MLFLOW_TRACKING_PASSWORD=<DAGSHUB_TOKEN> \
 python script.py
 
-# Run from Bash Terminal
+# Old Run from Bash Terminal
 export MLFLOW_TRACKING_URI=https://dagshub.com/<DAGSHUB_USER>/MLflow_Demo.mlflow
 export MLFLOW_TRACKING_USERNAME=<DAGSHUB_USERNAME>
 export MLFLOW_TRACKING_PASSWORD=<DAGSHUB_TOKEN>
